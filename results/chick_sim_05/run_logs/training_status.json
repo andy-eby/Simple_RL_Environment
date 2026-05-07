@@ -1,0 +1,80 @@
+{
+    "food_reward_base": {
+        "lesson_num": 2
+    },
+    "food_approach_scale": {
+        "lesson_num": 2
+    },
+    "hen_proximity_reward": {
+        "lesson_num": 2
+    },
+    "alarm_penalty": {
+        "lesson_num": 2
+    },
+    "predator_speed_multiplier": {
+        "lesson_num": 2
+    },
+    "ChickAgent": {
+        "checkpoints": [
+            {
+                "steps": 3498992,
+                "file_path": "C:\\Users\\Owner\\Downloads\\Simple_RL_Environment\\Simple_RL_Environment\\results\\chick_sim_05\\ChickAgent\\ChickAgent-3498992.onnx",
+                "reward": -2.2109492041847925,
+                "creation_time": 1777855641.8543897,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Owner\\Downloads\\Simple_RL_Environment\\Simple_RL_Environment\\results\\chick_sim_05\\ChickAgent\\ChickAgent-3498992.pt"
+                ]
+            },
+            {
+                "steps": 3999508,
+                "file_path": "C:\\Users\\Owner\\Downloads\\Simple_RL_Environment\\Simple_RL_Environment\\results\\chick_sim_05\\ChickAgent\\ChickAgent-3999508.onnx",
+                "reward": 2.5934036285788924,
+                "creation_time": 1777855971.5634642,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Owner\\Downloads\\Simple_RL_Environment\\Simple_RL_Environment\\results\\chick_sim_05\\ChickAgent\\ChickAgent-3999508.pt"
+                ]
+            },
+            {
+                "steps": 4499380,
+                "file_path": "C:\\Users\\Owner\\Downloads\\Simple_RL_Environment\\Simple_RL_Environment\\results\\chick_sim_05\\ChickAgent\\ChickAgent-4499380.onnx",
+                "reward": 4.346244856234519,
+                "creation_time": 1777856318.160532,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Owner\\Downloads\\Simple_RL_Environment\\Simple_RL_Environment\\results\\chick_sim_05\\ChickAgent\\ChickAgent-4499380.pt"
+                ]
+            },
+            {
+                "steps": 4999238,
+                "file_path": "C:\\Users\\Owner\\Downloads\\Simple_RL_Environment\\Simple_RL_Environment\\results\\chick_sim_05\\ChickAgent\\ChickAgent-4999238.onnx",
+                "reward": 0.7299280507223946,
+                "creation_time": 1777856659.59425,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Owner\\Downloads\\Simple_RL_Environment\\Simple_RL_Environment\\results\\chick_sim_05\\ChickAgent\\ChickAgent-4999238.pt"
+                ]
+            },
+            {
+                "steps": 5000116,
+                "file_path": "C:\\Users\\Owner\\Downloads\\Simple_RL_Environment\\Simple_RL_Environment\\results\\chick_sim_05\\ChickAgent\\ChickAgent-5000116.onnx",
+                "reward": 0.9468869268894196,
+                "creation_time": 1777856659.7067397,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Owner\\Downloads\\Simple_RL_Environment\\Simple_RL_Environment\\results\\chick_sim_05\\ChickAgent\\ChickAgent-5000116.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 5000116,
+            "file_path": "C:\\Users\\Owner\\Downloads\\Simple_RL_Environment\\Simple_RL_Environment\\results\\chick_sim_05\\ChickAgent.onnx",
+            "reward": 0.9468869268894196,
+            "creation_time": 1777856659.7067397,
+            "auxillary_file_paths": [
+                "C:\\Users\\Owner\\Downloads\\Simple_RL_Environment\\Simple_RL_Environment\\results\\chick_sim_05\\ChickAgent\\ChickAgent-5000116.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.3.1+cpu"
+    }
+}

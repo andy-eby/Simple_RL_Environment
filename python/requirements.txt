@@ -1,0 +1,5 @@
+mlagents
+matplotlib
+pandas
+numpy
+tensorboard

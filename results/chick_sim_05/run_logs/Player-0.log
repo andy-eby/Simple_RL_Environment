@@ -1,0 +1,66 @@
+Mono path[0] = 'C:/Users/Owner/Downloads/Simple_RL_Environment/Simple_RL_Environment/Builds/Simple_RL_Environment_Data/Managed'
+Mono config path = 'C:/Users/Owner/Downloads/Simple_RL_Environment/Simple_RL_Environment/Builds/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.3.10f1 (e35f0c77bd8e)
+[Subsystems] Discovering subsystems at path C:/Users/Owner/Downloads/Simple_RL_Environment/Simple_RL_Environment/Builds/Simple_RL_Environment_Data/UnitySubsystems
+[D3D12 Device Filter] Vendor Name: Intel
+[D3D12 Device Filter] Device Name: Intel(R) UHD Graphics
+[D3D12 Device Filter] Driver Version: 30.0.101.3111
+[D3D12 Device Filter] Feature Level: 12.1
+[D3D12 Device Filter] Graphics Memory: 3941 MB
+[D3D12 Device Filter] Processor Count: 4
+[D3D12 Device Filter] Device Type: Integrated
+[D3D12 Device Filter] D3D12 API denied by user filter: {"Processor Count Comparator": Less Than Or Equal To"Processor Count": "4", "Device Type:": Do Not Care}
+GfxDevice: creating device client; kGfxThreadingModeClientWorkerJobs
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) UHD Graphics (ID=0x9a78)
+    Vendor:   Intel
+    VRAM:     3941 MB
+    Driver:   30.0.101.3111
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.265 seconds
+- Finished resetting the current domain, in  0.004 seconds
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+<RI> Initializing input.
+Using Windows.Gaming.Input
+UnloadTime: 70.182100 ms
+Failed to create agent because there is no valid NavMesh
+Failed to create agent because there is no valid NavMesh
+Registered Communicator in Agent.
+[GenerationStatsLogger] CSV output path: C:\Users\Owner\Downloads\Simple_RL_Environment\Simple_RL_Environment\results\chick_sim_05\generation_stats.csv
+Generation 1 started with 20 agents.
+[Predator] Respawn skipped ResetPath because the agent is not on a NavMesh yet.
+Generation 1 ended.
+[Gen 1] Mean Fitness: 34.49 | Max: 66.96 | Survival: 65 % | Food: 2.10
+Generation 2 started with 20 agents.
+Generation 2 ended.
+[Gen 2] Mean Fitness: 31.10 | Max: 86.66 | Survival: 55 % | Food: 2.25
+Generation 3 started with 20 agents.
+Generation 3 ended.
+[Gen 3] Mean Fitness: 21.96 | Max: 57.32 | Survival: 45 % | Food: 1.70
+Generation 4 started with 20 agents.
+Generation 4 ended.
+[Gen 4] Mean Fitness: 16.12 | Max: 47.99 | Survival: 50 % | Food: 1.45
+Generation 5 started with 20 agents.
+Generation 5 ended.
+[Gen 5] Mean Fitness: 12.62 | Max: 32.17 | Survival: 55 % | Food: 1.85
+Generation 6 started with 20 agents.
+Generation 6 ended.
+[Gen 6] Mean Fitness: 4.63 | Max: 31.69 | Survival: 75 % | Food: 1.50
+Generation 7 started with 20 agents.
+Generation 7 ended.
+[Gen 7] Mean Fitness: 16.16 | Max: 49.98 | Survival: 60 % | Food: 1.55
+Generation 8 started with 20 agents.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.

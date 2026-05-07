@@ -1,0 +1,171 @@
+Mono path[0] = 'C:/Users/Owner/Downloads/Simple_RL_Environment/Simple_RL_Environment/Builds/Simple_RL_Environment_Data/Managed'
+Mono config path = 'C:/Users/Owner/Downloads/Simple_RL_Environment/Simple_RL_Environment/Builds/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.3.10f1 (e35f0c77bd8e)
+[Subsystems] Discovering subsystems at path C:/Users/Owner/Downloads/Simple_RL_Environment/Simple_RL_Environment/Builds/Simple_RL_Environment_Data/UnitySubsystems
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.680 seconds
+- Finished resetting the current domain, in  0.004 seconds
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Microsoft Media Foundation video decoding to texture disabled: graphics device is Null, only Direct3D 11 and Direct3D 12 (only on desktop) are supported for hardware-accelerated video decoding.
+UnloadTime: 2.998600 ms
+Failed to create agent because there is no valid NavMesh
+Failed to create agent because there is no valid NavMesh
+Registered Communicator in Agent.
+[GenerationStatsLogger] CSV output path: C:\Users\Owner\Downloads\Simple_RL_Environment\Simple_RL_Environment\results\chick_sim_05\generation_stats.csv
+Generation 1 started with 20 agents.
+[Predator] Respawn skipped ResetPath because the agent is not on a NavMesh yet.
+Generation 1 ended.
+[Gen 1] Mean Fitness: 9.99 | Max: 33.94 | Survival: 45 % | Food: 0.20
+Generation 2 started with 20 agents.
+Generation 2 ended.
+[Gen 2] Mean Fitness: 3.64 | Max: 19.99 | Survival: 35 % | Food: 0.10
+Generation 3 started with 20 agents.
+Generation 3 ended.
+[Gen 3] Mean Fitness: 8.42 | Max: 28.35 | Survival: 30 % | Food: 0.05
+Generation 4 started with 20 agents.
+Generation 4 ended.
+[Gen 4] Mean Fitness: 7.08 | Max: 25.45 | Survival: 45 % | Food: 0.20
+Generation 5 started with 20 agents.
+Generation 5 ended.
+[Gen 5] Mean Fitness: 0.46 | Max: 6.76 | Survival: 45 % | Food: 0.00
+Generation 6 started with 20 agents.
+Generation 6 ended.
+[Gen 6] Mean Fitness: 5.49 | Max: 24.30 | Survival: 25 % | Food: 0.00
+Generation 7 started with 20 agents.
+Generation 7 ended.
+[Gen 7] Mean Fitness: 2.75 | Max: 17.66 | Survival: 40 % | Food: 0.00
+Generation 8 started with 20 agents.
+Generation 8 ended.
+[Gen 8] Mean Fitness: 3.40 | Max: 27.91 | Survival: 35 % | Food: 0.15
+Generation 9 started with 20 agents.
+Generation 9 ended.
+[Gen 9] Mean Fitness: 1.67 | Max: 9.45 | Survival: 45 % | Food: 0.05
+Generation 10 started with 20 agents.
+Generation 10 ended.
+[Gen 10] Mean Fitness: 1.15 | Max: 16.65 | Survival: 50 % | Food: 0.20
+Generation 11 started with 20 agents.
+Generation 11 ended.
+[Gen 11] Mean Fitness: 6.81 | Max: 35.07 | Survival: 40 % | Food: 0.25
+Generation 12 started with 20 agents.
+Generation 12 ended.
+[Gen 12] Mean Fitness: 3.43 | Max: 31.07 | Survival: 45 % | Food: 0.10
+Generation 13 started with 20 agents.
+Generation 13 ended.
+[Gen 13] Mean Fitness: 1.44 | Max: 18.63 | Survival: 50 % | Food: 0.05
+Generation 14 started with 20 agents.
+Generation 14 ended.
+[Gen 14] Mean Fitness: 5.23 | Max: 29.15 | Survival: 40 % | Food: 0.15
+Generation 15 started with 20 agents.
+Generation 15 ended.
+[Gen 15] Mean Fitness: 1.81 | Max: 10.12 | Survival: 35 % | Food: 0.10
+Generation 16 started with 20 agents.
+Generation 16 ended.
+[Gen 16] Mean Fitness: 1.66 | Max: 9.38 | Survival: 40 % | Food: 0.05
+Generation 17 started with 20 agents.
+Generation 17 ended.
+[Gen 17] Mean Fitness: 7.37 | Max: 32.28 | Survival: 40 % | Food: 0.30
+Generation 18 started with 20 agents.
+Generation 18 ended.
+[Gen 18] Mean Fitness: 10.17 | Max: 42.69 | Survival: 35 % | Food: 1.05
+Generation 19 started with 20 agents.
+Generation 19 ended.
+[Gen 19] Mean Fitness: 6.89 | Max: 36.77 | Survival: 40 % | Food: 0.80
+Generation 20 started with 20 agents.
+Generation 20 ended.
+[Gen 20] Mean Fitness: 12.00 | Max: 39.86 | Survival: 40 % | Food: 1.10
+Generation 21 started with 20 agents.
+Generation 21 ended.
+[Gen 21] Mean Fitness: 6.52 | Max: 49.50 | Survival: 55 % | Food: 0.80
+Generation 22 started with 20 agents.
+Generation 22 ended.
+[Gen 22] Mean Fitness: 18.87 | Max: 72.14 | Survival: 40 % | Food: 1.00
+Generation 23 started with 20 agents.
+Generation 23 ended.
+[Gen 23] Mean Fitness: 14.36 | Max: 52.66 | Survival: 40 % | Food: 0.70
+Generation 24 started with 20 agents.
+Generation 24 ended.
+[Gen 24] Mean Fitness: 15.64 | Max: 47.72 | Survival: 40 % | Food: 0.80
+Generation 25 started with 20 agents.
+Generation 25 ended.
+[Gen 25] Mean Fitness: 15.24 | Max: 48.79 | Survival: 45 % | Food: 0.90
+Generation 26 started with 20 agents.
+Generation 26 ended.
+[Gen 26] Mean Fitness: 5.74 | Max: 49.85 | Survival: 35 % | Food: 0.60
+Generation 27 started with 20 agents.
+Generation 27 ended.
+[Gen 27] Mean Fitness: 10.13 | Max: 47.26 | Survival: 35 % | Food: 0.80
+Generation 28 started with 20 agents.
+Generation 28 ended.
+[Gen 28] Mean Fitness: 9.69 | Max: 46.92 | Survival: 50 % | Food: 1.05
+Generation 29 started with 20 agents.
+Generation 29 ended.
+[Gen 29] Mean Fitness: 8.11 | Max: 42.59 | Survival: 40 % | Food: 0.90
+Generation 30 started with 20 agents.
+Generation 30 ended.
+[Gen 30] Mean Fitness: 21.97 | Max: 61.35 | Survival: 45 % | Food: 1.30
+Generation 31 started with 20 agents.
+Generation 31 ended.
+[Gen 31] Mean Fitness: 15.21 | Max: 58.82 | Survival: 45 % | Food: 0.85
+Generation 32 started with 20 agents.
+Generation 32 ended.
+[Gen 32] Mean Fitness: 17.44 | Max: 56.67 | Survival: 45 % | Food: 0.75
+Generation 33 started with 20 agents.
+Generation 33 ended.
+[Gen 33] Mean Fitness: 8.09 | Max: 31.41 | Survival: 50 % | Food: 1.10
+Generation 34 started with 20 agents.
+Generation 34 ended.
+[Gen 34] Mean Fitness: 12.10 | Max: 40.45 | Survival: 55 % | Food: 1.25
+Generation 35 started with 20 agents.
+Generation 35 ended.
+[Gen 35] Mean Fitness: 9.48 | Max: 29.94 | Survival: 50 % | Food: 1.10
+Generation 36 started with 20 agents.
+Generation 36 ended.
+[Gen 36] Mean Fitness: 9.62 | Max: 35.98 | Survival: 50 % | Food: 1.30
+Generation 37 started with 20 agents.
+Generation 37 ended.
+[Gen 37] Mean Fitness: 5.62 | Max: 33.40 | Survival: 60 % | Food: 1.40
+Generation 38 started with 20 agents.
+Generation 38 ended.
+[Gen 38] Mean Fitness: 15.01 | Max: 68.64 | Survival: 40 % | Food: 1.25
+Generation 39 started with 20 agents.
+Generation 39 ended.
+[Gen 39] Mean Fitness: 26.90 | Max: 62.61 | Survival: 55 % | Food: 1.30
+Generation 40 started with 20 agents.
+Generation 40 ended.
+[Gen 40] Mean Fitness: 25.44 | Max: 73.25 | Survival: 50 % | Food: 1.70
+Generation 41 started with 20 agents.
+Generation 41 ended.
+[Gen 41] Mean Fitness: 21.70 | Max: 64.75 | Survival: 50 % | Food: 1.40
+Generation 42 started with 20 agents.
+Generation 42 ended.
+[Gen 42] Mean Fitness: 21.66 | Max: 50.53 | Survival: 45 % | Food: 1.40
+Generation 43 started with 20 agents.
+Generation 43 ended.
+[Gen 43] Mean Fitness: 15.92 | Max: 56.73 | Survival: 45 % | Food: 0.80
+Generation 44 started with 20 agents.
+Generation 44 ended.
+[Gen 44] Mean Fitness: 11.33 | Max: 29.60 | Survival: 60 % | Food: 0.85
+Generation 45 started with 20 agents.
+Generation 45 ended.
+[Gen 45] Mean Fitness: 20.10 | Max: 52.65 | Survival: 35 % | Food: 1.40
+Generation 46 started with 20 agents.
+Unable to save timers to file C:/Users/Owner/Downloads/Simple_RL_Environment/Simple_RL_Environment/Builds/Simple_RL_Environment_Data\ML-Agents\Timers\ML-Agent RL Enviornment_timers.json
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
